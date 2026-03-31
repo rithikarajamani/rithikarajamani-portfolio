@@ -23,28 +23,28 @@ export const skills: SkillCategory[] = [
     category: "Frontend",
     items: ["ReactJS", "Next.js", "Astro.js", "JavaScript", "HTML/CSS", "SCSS"],
   },
-  { category: "Mobile", items: ["Flutter", "Firebase"] },
+  { category: "Mobile", items: ["Flutter", "Firebase", "Dart"] },
   {
     category: "State Mgmt (Frontend - React/Next.js)",
     items: ["Redux Toolkit", "Redux Saga"],
   },
   {
     category: "State Mgmt (Mobile - Flutter)",
-    items: ["Provider", "Riverpod", "GetX"],
+    items: ["Provider",  "GetX"],
   },
   {
     category: "APIs",
-    items: ["REST (Axios)", "GraphQL (Apollo Client)", "Socket.io"],
+    items: ["REST (Axios)", "GraphQL (Apollo Client)"],
   },
   {
     category: "Architecture",
-    items: ["Clean Architecture", "MVC", "Microservices", "Modular Design"],
+    items: ["MVC", "Microservices"],
   },
   {
     category: "Tooling",
     items: ["TypeScript", "Sentry", "Husky", "ESLint", "Prettier"],
   },
-  { category: "Learning", items: ["Java", "DBMS", "SQL", "Dart"] },
+  { category: "Learning", items: ["Java", "DBMS", "SQL"] },
 ];
 
 export const experiences: ExperienceItem[] = [
@@ -110,7 +110,6 @@ export const projects: ProjectItem[] = [
       "Redux Saga",
       "Tailwind CSS",
       "shadcn/ui",
-      "Socket.io",
       "Sentry",
       "jsPDF",
     ],
